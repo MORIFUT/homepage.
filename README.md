@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="ja" class="scroll-smooth">
 <head>
@@ -52,7 +51,6 @@
             user-select: none;
             pointer-events: none;
         }
-
         .hero-pattern {
             background-color: #030712;
             background-image: 
@@ -63,7 +61,6 @@
             background-size: cover;
             background-position: center;
         }
-        
         .cta-pattern {
             background-color: #030712;
             background-image: 
@@ -73,7 +70,6 @@
             background-size: cover;
             background-position: center;
         }
-
         /* ネオンホバーエフェクト */
         .neon-shadow {
             box-shadow: 0 0 15px rgba(37, 99, 235, 0.3);
@@ -85,7 +81,6 @@
     </style>
 </head>
 <body class="font-sans bg-slate-950 text-slate-100 antialiased selection:bg-brand-primary selection:text-white">
-
     <!-- ナビゲーションバー -->
     <header class="sticky top-0 z-50 bg-slate-950/90 backdrop-blur-md border-b border-slate-900 shadow-xl">
         <div class="max-w-6xl mx-auto px-4 h-20 flex items-center justify-between">
@@ -94,7 +89,6 @@
                 <span class="text-3xl font-black font-en tracking-tighter text-brand-primary group-hover:text-brand-cyan transition duration-300">MORIFUT</span>
                 <span class="text-xs bg-brand-primary text-white font-bold px-2.5 py-1 rounded border border-brand-cyan/30">IWATE</span>
             </a>
-
             <!-- デスクトップメニュー -->
             <nav class="hidden md:flex items-center space-x-8 font-bold tracking-wider text-sm">
                 <a href="#about" class="text-slate-400 hover:text-white transition duration-200">MORIFUTとは</a>
@@ -106,13 +100,11 @@
                     <span>予約する</span>
                 </a>
             </nav>
-
             <!-- モバイルメニューボタン -->
             <button id="mobile-menu-btn" class="md:hidden text-slate-200 hover:text-brand-cyan focus:outline-none" aria-label="メニューを開く">
                 <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
             </button>
         </div>
-
         <!-- モバイルドロワーメニュー -->
         <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-b border-slate-900 px-4 py-8 space-y-5 absolute left-0 w-full shadow-2xl transition-all duration-300">
             <a href="#about" class="block font-bold text-slate-300 hover:text-brand-cyan py-2 border-b border-slate-900">MORIFUTとは</a>
@@ -125,36 +117,30 @@
             </a>
         </div>
     </header>
-
     <!-- ヒーローセクション -->
     <section class="hero-pattern py-16 lg:py-32 relative overflow-hidden flex items-center">
         <!-- 背景文字 "MORIFUT" -->
         <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none z-0">
             <div class="giant-text-bg mt-12">MORIFUT</div>
         </div>
-
         <!-- グラデーションオーバーレイ -->
-        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent z-10"></div>
-        
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent z-10"></div>        
         <div class="max-w-6xl mx-auto px-4 relative z-20 w-full text-center lg:text-left">
             <div class="lg:flex lg:items-center lg:justify-between gap-12">
                 <div class="lg:w-8/12 space-y-6">
                     <div class="inline-flex items-center space-x-2 bg-brand-primary/20 text-brand-cyan px-4 py-1.5 rounded-lg text-xs font-black tracking-widest uppercase border border-brand-primary/40">
                         <span class="flex h-2.5 w-2.5 rounded-full bg-brand-cyan animate-ping"></span>
                         <span>IWATE SPORTS COMMUNITY</span>
-                    </div>
-                    
+                    </div>                    
                     <!-- メインコピー（改行位置を最適化。モバイルでは「フットサル・サッカーを」で改行） -->
                     <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-snug tracking-tighter">
                         岩手で気軽にフットサル・<br class="sm:hidden">サッカーをするなら<br class="hidden sm:block">
                         <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-cyan font-en text-5xl sm:text-7xl lg:text-8xl block mt-2">MORIFUT</span>
-                    </h1>
-                    
+                    </h1>                    
                     <!-- サブコピー -->
                     <p class="text-lg sm:text-xl text-slate-200 font-black tracking-wider bg-slate-900/80 border-l-4 border-brand-cyan inline-block px-4 py-2 rounded-r-lg">
                         経験者・未経験も大歓迎
                     </p>
-
                     <!-- LINEお問い合わせ（スマホ画面でも1〜2行で綺麗に収まる改行に調整） -->
                     <div class="bg-brand-primary/10 border border-brand-primary/30 rounded-xl p-4 max-w-xl backdrop-blur-sm mx-auto lg:mx-0">
                         <p class="text-sm sm:text-base text-brand-cyan font-bold flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-1 sm:gap-2">
@@ -164,8 +150,7 @@
                             </span>
                             <span>LINEでお問い合わせください。</span>
                         </p>
-                    </div>
-                    
+                    </div>                    
                     <!-- 呼びかけボタンエリア -->
                     <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
                         <a href="https://lin.ee/ZAr0ihf" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-line hover:bg-[#05b34c] text-white text-lg px-10 py-4 rounded-xl font-black shadow-2xl hover:scale-105 transition duration-200 flex items-center justify-center space-x-3">
